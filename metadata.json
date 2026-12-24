@@ -1,0 +1,6 @@
+{
+  "name": "BHU CHS AI KBC Quiz",
+  "description": "Royal KBC-style live AI quiz stage for Banaras Hindu University Central Hindu School (BHU CHS) Class 9th SET preparation, branded for GAURAV BIND.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
